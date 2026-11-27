@@ -1,0 +1,31 @@
+
+<section class="hva-meter">
+  <p class="headertext">
+    <strong>HvA-Meter</strong>
+
+    {% if average %}
+      <data class="score" value="{{ average }}">
+        {{ average | string | replace(".", ",") }}
+      </data>
+    {% else %}
+      <span class="score">*</span>
+    {% endif %}
+
+    <a class="voting" href="/uitslagen/">
+      {{ voteCount }}
+      {% if voteCount == 1 %}
+        stem
+      {% else %}
+        stemmen
+      {% endif %}
+    </a>
+
+    <span class="today">vandaag</span>
+  </p>
+
+  <p class="question">Welk cijfer geef jij je dag?</p>
+
+  <button class="vote" command="show-modal" commandfor="popup">
+    Stem ➔
+  </button>
+</section>
