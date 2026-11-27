@@ -7,6 +7,7 @@
   <link rel="stylesheet" href="/styles/style.css">
   <link rel="stylesheet" href="/styles/header.css">
   <link rel="stylesheet" href="/styles/meter-header.css">
+  <link rel="stylesheet" href="styles/blauwe-artikelen.css">
 </head>
 <body>
 
@@ -14,7 +15,7 @@
   {% include "../partials/meterHeader.njk" %}
 
   <main>
-    {{ content | safe }}
+    {% include "../partials/blauweArtikelen.njk" %}
   </main>
 
 </body>
