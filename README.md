@@ -27,7 +27,8 @@ De instructie vind je in de [Wiki](https://github.com/fdnd-task/choices-choices-
 <!-- Bij Kenmerken staat welke technieken zijn gebruikt en hoe. Wat is de HTML structuur? Wat zijn de belangrijkste dingen in CSS? Wat is er met Javascript gedaan en hoe? Misschien heb je een framwork of library gebruikt? -->
 
 ## Installatie
-
+11ty
+livelink: https://incredible-starburst-810e2c.netlify.app/
 ## Gebruik
 
 ## Bronnen
